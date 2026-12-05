@@ -469,5 +469,53 @@
     "date": "2026-12-03",
     "sent_at": "2026-12-05T00:11:35.121928+00:00",
     "fingerprint": null
+  },
+  "signal:2026-12-04": {
+    "key": "signal:2026-12-04",
+    "kind": "signal",
+    "date": "2026-12-04",
+    "sent_at": "2026-12-05T03:15:17.294846+00:00",
+    "fingerprint": "a055d09a7818a2fe9b383b442682a0f38b689402a41c424f58959a810a67312a",
+    "auxiliary": {
+      "version": "aux-v1",
+      "available": true,
+      "date": "2026-12-04",
+      "previous_date": "2026-12-03",
+      "close": 26895.386719,
+      "moving_averages": {
+        "50": 28702.896992,
+        "200": 28161.830068,
+        "225": 27842.074679,
+        "250": 27603.715117,
+        "275": 27386.364425
+      },
+      "close_vs_ma_pct": {
+        "50": -6.29731,
+        "200": -4.497021,
+        "225": -3.400206,
+        "250": -2.566062,
+        "275": -1.792782
+      },
+      "long_position": "하단",
+      "previous_long_position": "구간 내·선 접촉",
+      "ma50_vs_ma200": "상회",
+      "previous_ma50_vs_ma200": "상회",
+      "ma_spread_pct": 1.921278,
+      "drawdown_pct": -13.864988,
+      "drawdown_change_pp": -2.291794,
+      "previous_peak_close": 31224.685547,
+      "peak_changed": false,
+      "peak_close": 31224.685547,
+      "peak_date": "2026-10-06",
+      "peak_sessions": 252,
+      "vix10": 24.07,
+      "vix_change": -0.677,
+      "vix_sessions": 10,
+      "vix_alignment": "원본 signal.align의 NDX 거래일 기준 · 과거 VIX 결측 전일 값 이월",
+      "vix_alignment_total_filled_sessions": 4
+    },
+    "target": "CASH",
+    "previous": "CASH",
+    "action_required": false
   }
 }
