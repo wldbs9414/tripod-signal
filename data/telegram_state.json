@@ -517,5 +517,12 @@
     "target": "CASH",
     "previous": "CASH",
     "action_required": false
+  },
+  "waiting:2026-12-07": {
+    "key": "waiting:2026-12-07",
+    "kind": "waiting",
+    "date": "2026-12-04",
+    "sent_at": "2026-12-08T00:12:33.241895+00:00",
+    "fingerprint": null
   }
 }
