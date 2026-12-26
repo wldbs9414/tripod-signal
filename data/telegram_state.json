@@ -1273,5 +1273,12 @@
     "target": "G15_UP",
     "previous": "CASH",
     "action_required": true
+  },
+  "waiting:2026-12-25": {
+    "key": "waiting:2026-12-25",
+    "kind": "waiting",
+    "date": "2026-12-24",
+    "sent_at": "2026-12-26T03:06:16.267935+00:00",
+    "fingerprint": null
   }
 }
